@@ -1,0 +1,29 @@
+.event-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.event-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.event-description {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.event-details p {
+  margin: 8px 0;
+  color: #555;
+}
+

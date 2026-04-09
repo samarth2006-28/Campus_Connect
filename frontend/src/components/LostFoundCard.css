@@ -1,0 +1,47 @@
+.lostfound-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+
+.lostfound-card.resolved {
+  opacity: 0.6;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.badge {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.badge.lost {
+  background: #ffc107;
+  color: #000;
+}
+
+.badge.found {
+  background: #28a745;
+  color: white;
+}
+
+.badge.resolved-badge {
+  background: #6c757d;
+  color: white;
+}
+
+.card-details p {
+  margin: 8px 0;
+  color: #555;
+}
+
