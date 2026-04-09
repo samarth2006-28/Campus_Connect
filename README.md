@@ -4,10 +4,6 @@ CampusConnect is a full-stack campus community platform for students to share up
 
 This repository contains a React frontend and an Express + MongoDB backend with modular APIs for each feature area.
 
-## Ownership and Contributor Information
-
-- **Project Owner:** Samarth A
-- **Primary and Only Contributor:** Samarth A
 
 ## Table of Contents
 
